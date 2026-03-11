@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f3f4f6;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+/* Make markers slide smoothly when coordinates change (5s intervals) */
+.leaflet-marker-icon, .leaflet-marker-shadow {
+  transition: transform 1.5s ease-out, opacity 0.5s ease-out !important;
+}
